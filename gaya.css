@@ -4,6 +4,8 @@
 }
 :root {
     --warna-utama1-cerah: rgb(255, 242, 225);
+    --warna-font-judul: hsl(27, 90%, 16%);
+    --warna-coksu-light: rgb(82, 57, 24);
     --font-judul: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --font-teks: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
@@ -32,7 +34,7 @@ nav li {
 }
 li a {
     text-decoration: none;
-    color: rgb(90, 59, 16);
+    color: var(--warna-font-judul);
     font-weight: 700;
     padding-bottom: 50px;
     transition: all 0.2s;
@@ -56,13 +58,14 @@ li a:active {
 }
 h1 {
     font-size: 5rem;
-    color: hsl(27, 90%, 16%);
+    color: var(--warna-font-judul);
 }
 h1 + p {
     font-size: 23px;
     line-height: 1.4;
     font-weight: 500;
     font-family: var(--font-teks);
+    color: var(--warna-font-judul);
 }
 .btn-temukan-sekarang {
     background-color: hsla(83, 57%, 25%, 0.827);
@@ -119,17 +122,42 @@ h1, h1 + p, .btn-temukan-sekarang {
     color: rgb(255, 255, 255);
 }
 .wadah-per1-ikon p {
-    color: rgb(58, 40, 15);
+    color: var(--warna-coksu-light);
     padding: 9px 0;
     font-size: 18px;
     font-family: var(--font-judul);
 }
-/* .tentang-kami {
-    
-} */
+.tentang-kami {
+  display: flex;
+  align-items: center;
+}
 .img-tentang-kami {
-    width: 29%;
+    width: 31%;
     height: auto;
     margin-top: 14%;
     margin-left: 9%;
+}
+.teks-judul {
+    color: var(--warna-font-judul);
+    width: auto;
+}
+.teks-judul h2 {
+    font-size: 3rem;
+    font-family: var(--font-judul);
+    margin-left: 25rem;
+    margin-bottom: 1.5rem;
+    margin-top: 20%;
+}
+.teks-judul p {
+    font-family: var(--font-teks);
+    font-size: 19.3px;
+    font-weight: 300;
+    line-height: 2.1;
+    width: 60%;
+    text-align: center;
+    margin-left: 17.4%;
+    height: auto;
+}
+.pita {
+    font-size: 2rem;
 }
