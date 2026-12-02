@@ -1,11 +1,11 @@
-<!-- Mulai start hari Selasa 01-12-2026
+<!-- Mulai start projek ini hari Selasa 01-12-2026
  
 CATATAN PROJEK:
 Ini adalah web pengadopsian kucing. Untuk sekarang baru bikin hero nya aja dan masih belum selesai 
 karena harus bagi waktu sama belajar materi css. Rencananya mau ditambahin formulir adopsi kaya 
-tanggal ambil kucingnya kapan, kucing mana yang mau diadopsi, bikin pengajuan adopsi lah istilahnya.
-Kalau masih ada cukup waktu saya usahakan webnya jadi responsif. Web ini hanya front-end nya saja, 
-nga sama back-end.
+tanggal ambil kucingnya kapan, kucing mana yang mau diadopsi, bikin pengajuan adopsi lah istilahnya,
+sama mau ditambahin formulir donasi juga. Kalau masih ada cukup waktu saya usahakan webnya jadi 
+responsif. Web ini hanya front-end nya saja, nga sama back-end.
 
 PROGRES MATERI CSS:
 Sekarang (Rabu, 02-12-2026) baru nyampe The Box Model-->
@@ -17,26 +17,47 @@ Sekarang (Rabu, 02-12-2026) baru nyampe The Box Model-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Adopsi Kucing</title>
     <link rel="stylesheet" href="gaya.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
     <header>
         <nav>
             <ul>
                 <li><a href="">Beranda</a></li>
-                <li><a href="">Tentang Kami</a></li>
                 <li><a href="">Kucing Tersedia</a></li>
                 <li><a href="">Adopsi</a></li>
                 <li><a href="">Galeri</a></li>
+                <li><a href="#tentang-kami">Tentang Kami</a></li>
+                <li><a href="">Lokasi</a></li>
+                <li><a href="">Kontak</a></li>
             </ul>
         </nav>
         <img src="asset/img/logo.png" alt="logo" class="logo">
         <h1>Tempat awal <br> kisah sahabat  <br> kecilmu</h1>
-        <p>Lorem ipsum is placeholder text used in graphic design, <br> publishing, and  web development to preview layouts before <br> final content is available.</p>
+        <p>Kami menyelamatkan, merawat, <br> dan mencarikan keluarga baru untuk <br> mereka agar bisa hidup lebih layak <br> dan dicintai.</p>
         <button class="btn-temukan-sekarang"><a href="">TEMUKAN SEKARANG</a></button>
-
-        <div class="bulet-bawah-header">
-            <div></div>
-        </div>
+        <div class="pembungkus-utama-4-ikon">
+        <div class="wadah-per1-ikon">
+                <i class="fa-solid fa-heart"></i><p>Dirawat dengan <br> kasih & sayang</p>
+            </div>
+            <div class="wadah-per1-ikon">
+                <i class="fa-solid fa-paw"></i><p>Rumah singgah <br> terhangat mereka</p>
+            </div>
+            <div class="wadah-per1-ikon">
+                <i class="fa-solid fa-sack-xmark"></i><p>Gratis adopsi, <br> tanpa biaya</p>
+            </div>
+            <div class="wadah-per1-ikon">
+                <i class="fa-solid fa-hand-holding-dollar"></i><p>Open donasi <br>untuk kucing</p>
+         </div>
+     </div>
     </header>
+    <main>
+        <section id="tentang-kami">
+            <div class="tentang-kami">
+            <img src="asset/img/gambar-pendukung.png" alt="" class="img-tentang-kami">
+           </div>
+        </section>
+    </main>
+    
 </body>
 </html>
