@@ -1,16 +1,14 @@
 <!-- Mulai start projek ini hari Selasa 01-12-2026
  
 CATATAN PROJEK:
-Ini adalah web pengadopsian kucing. Untuk sekarang heronya udah selesai, tinggal efek2 animasi tammbahan untuk nav, 
-dan berikutnya ntar mau bikin bagian tentang kami (disamping kanan foto anim cewe). Sempurna di zoom page 67% (browser edge).
+Ini adalah web pengadopsian kucing. Kalau masih ada cukup waktu saya usahakan webnya jadi 
+responsif. Web ini hanya front-end nya saja, nga sama back-end. 
 
-Rencananya mau ditambahin formulir adopsi kaya 
-tanggal ambil kucingnya kapan, kucing mana yang mau diadopsi, bikin pengajuan adopsi lah istilahnya,
-sama mau ditambahin formulir donasi juga. Kalau masih ada cukup waktu saya usahakan webnya jadi 
-responsif. Web ini hanya front-end nya saja, nga sama back-end.
+Hari ini selesai ngerjain bagian Kucing Tersedia sama Galeri. Neks mau ngerjain formulir adops nya
+dan nambahin hiasan lain kalo rupanya terlalu sepi, jadi biar estetik gitu.
 
 PROGRES MATERI CSS:
-Sekarang (Rabu, 02-12-2026) baru nyampe The Box Model-->
+Sekarang (KAMIS, 03-12-2026) baru nyampe The Box Model-->
 
 <!DOCTYPE html>
 <html lang="id">
@@ -22,13 +20,13 @@ Sekarang (Rabu, 02-12-2026) baru nyampe The Box Model-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    <header>
+    <header id="beranda">
         <nav>
             <ul>
-                <li><a href="">Beranda</a></li>
-                <li><a href="">Kucing Tersedia</a></li>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#kucing-tersedia">Kucing Tersedia</a></li>
                 <li><a href="">Adopsi</a></li>
-                <li><a href="">Galeri</a></li>
+                <li><a href="#galeri">Galeri</a></li>
                 <li><a href="#tentang-kami">Tentang Kami</a></li>
                 <li><a href="">Lokasi</a></li>
                 <li><a href="">Kontak</a></li>
@@ -53,17 +51,109 @@ Sekarang (Rabu, 02-12-2026) baru nyampe The Box Model-->
          </div>
      </div>
     </header>
-    <main>
         <section id="tentang-kami">
             <div class="tentang-kami">
             <img src="asset/img/gambar-pendukung.png" alt="" class="img-tentang-kami">
-            <div class="teks-judul">
+            <div class="teks-judul-tentang-kami">
                 <h2>Tentang Kami</h2>
                  <p>Meowsika adalah pusat adopsi kucing yang berfokus penuh pada penyelamatan dan penyaluran kucing terlantar kepada keluarga yang bertanggung jawab. Setiap kucing yang kami rawat telah melalui pemeriksaan kesehatan lengkap, vaksinasi, dan sterilisasi agar siap menjadi bagian dari keluarga barumu. Mari bersama-sama memberikan mereka kesempatan kedua untuk merasakan kehangatan rumah selamanya. <br> <span class="pita">────୨ৎ────</span></p>
             </div>
            </div>
         </section>
+    <main>
+        <section id="kucing-tersedia">
+            <div class="pembungkus-utama-kucing-tersedia">
+                <div class="teks-judul">
+                    <h2>Temukan Teman Kecilmu!</h2>
+                    <p><a href="">Lebih Banyak</a></p>
+                </div>
+                <div class="wadah-utama-kucing">
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing2-dion.jpeg" alt="Kucing kampung domestik, warna mujaer, mata sayu.">
+                    <p class="nama-kucing">Dion</p>
+                    <p class="umur-kucing">1 Tahun</p>
+                    <p class="jenis-kelamin-jantan">Jantan</p>
+                    <p class="jenis-kucing">Domestik</p>
+                </div>
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing4-nolan.jpeg" alt="Kucing kampung domestik, putih hitam mujaer.">
+                    <p class="nama-kucing">Nolan</p>
+                    <p class="umur-kucing">6 Bulan</p>
+                    <p class="jenis-kelamin-jantan">Jantan</p>
+                    <p class="jenis-kucing">Domestik</p>
+                </div>
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing3-luna.jpeg" alt="Kucing anggora, warna abu miks.">
+                    <p class="nama-kucing">Lulu</p>
+                    <p class="umur-kucing">1 Tahun</p>
+                    <p class="jenis-kelamin-betina">Betina</p>
+                    <p class="jenis-kucing">Anggora</p>
+                </div>
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing4-olen.jpeg" alt="Kucing kampung domestik, warna oren.">
+                    <p class="nama-kucing">Olen</p>
+                    <p class="umur-kucing">2 Tahun</p>
+                    <p class="jenis-kelamin-betina">Betina</p>
+                    <p class="jenis-kucing">Domestik</p>
+                </div>
+                <!-- baris 2 -->
+                 <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing5-ireng.jpeg" alt="Kucing kampung domestik, warna ful hitam.">
+                    <p class="nama-kucing">Ireng</p>
+                    <p class="umur-kucing">1 Tahun</p>
+                    <p class="jenis-kelamin-betina">Betina</p>
+                    <p class="jenis-kucing">Domestik</p>
+                </div>
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing7-cia.jpeg" alt="Kucing kampung domestik, warna hitam miks.">
+                    <p class="nama-kucing">Cia</p>
+                    <p class="umur-kucing">2 Tahun</p>
+                    <p class="jenis-kelamin-betina">Betina</p>
+                    <p class="jenis-kucing">Domestik</p>
+                </div>
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing1-gemoy.jpeg" alt="Kucing kampung domestik, warna putih miks mujaer.">
+                    <p class="nama-kucing">Gemoy</p>
+                    <p class="umur-kucing">2 Tahun</p>
+                    <p class="jenis-kelamin-jantan">Jantan</p>
+                    <p class="jenis-kucing">Domestik</p>
+                </div>
+                <div class="wadah-perfoto-kucing">
+                    <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing8-biscuit.jpeg" alt="Kucing ragdoll, warna krim dengan ujung coklat, mata biru.">
+                    <p class="nama-kucing">Biscuit</p>
+                    <p class="umur-kucing">6 Bulan</p>
+                    <p class="jenis-kelamin-betina">Betina</p>
+                    <p class="jenis-kucing">Ragdoll</p>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri">
+            <div class="pembungkus-utama-galeri">
+                <div class="teks-judul">
+                    <h2>Galeri</h2>
+                    <p>Kumpulan foto-foto kucing kami.</p>
+                    <p><a href="">Lebih Banyak</a></p>
+                </div>
+                <div class="galeri-kucing">
+                <img src="/adopsi_kucing/asset/img/galeri/1-dion.jpeg
+                " alt="Dion dengan pupil mata ful.">
+                <img src="/adopsi_kucing/asset/img/galeri/3-lulu_ireng_olen_gemoy.jpeg
+                " alt="4 kucing lagi makan bersama.">
+                <img src="/adopsi_kucing/asset/img/galeri/2-gemoy.jpeg
+                " alt="Gemoy duduk pangku imut.">
+                <img src="/adopsi_kucing/asset/img/galeri/5-olen_lulu_ireng.jpeg
+                " alt="4 kucing sedang tidur di kasur bersama.">
+                <img src="/adopsi_kucing/asset/img/galeri/6-ireng.jpeg
+                " alt="Ireng menatap ke kamera dengan pupil mata penuh.">
+                <img src="/adopsi_kucing/asset/img/galeri/9-olen.jpeg
+                " alt="Olen menatap kamera dengan komuk plenger menggemaskan.">
+                <img src="/adopsi_kucing/asset/img/galeri/10-ireng_olen.jpeg
+                " alt="Ireng dan Olen mungil sedang menunggu dibukakan pintu.">
+                </div>
+            </div>
+        </section>
     </main>
-    
 </body>
 </html>
