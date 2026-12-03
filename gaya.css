@@ -4,6 +4,7 @@
 }
 :root {
     --warna-utama1-cerah: rgb(255, 242, 225);
+    --warna-utama2-coklat: rgba(251, 216, 176, 0.368);
     --warna-font-judul: hsl(27, 90%, 16%);
     --warna-coksu-light: rgb(82, 57, 24);
     --font-judul: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -16,7 +17,9 @@ header {
     background-image: url('/adopsi_kucing/asset/img/banner_web.png');
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: fixed;
     height: 1000px;
+    border-radius: 0 0 70px 70px;
     padding-top: 1.3%;
 }
 nav {
@@ -127,28 +130,28 @@ h1, h1 + p, .btn-temukan-sekarang {
     font-size: 18px;
     font-family: var(--font-judul);
 }
+
+/* TENTANG KAMI */
 .tentang-kami {
   display: flex;
   align-items: center;
+  margin-top: 14%;
 }
 .img-tentang-kami {
     width: 31%;
     height: auto;
-    margin-top: 14%;
     margin-left: 9%;
 }
-.teks-judul {
+.teks-judul-tentang-kami {
     color: var(--warna-font-judul);
-    width: auto;
 }
-.teks-judul h2 {
+.teks-judul-tentang-kami h2 {
     font-size: 3rem;
     font-family: var(--font-judul);
     margin-left: 25rem;
     margin-bottom: 1.5rem;
-    margin-top: 20%;
 }
-.teks-judul p {
+.teks-judul-tentang-kami p {
     font-family: var(--font-teks);
     font-size: 19.3px;
     font-weight: 300;
@@ -160,4 +163,120 @@ h1, h1 + p, .btn-temukan-sekarang {
 }
 .pita {
     font-size: 2rem;
+}
+
+/* CUKING-CUKING */
+.pembungkus-utama-kucing-tersedia {
+    background-color: rgba(251, 216, 176, 0.368);
+    height: 30%;
+    width: 96%;
+    margin: 10% 0 0 1.7%;
+    padding: 5px;
+    border-radius: 40px;
+}
+.teks-judul {
+    text-align: center;
+    padding: 10px;
+}
+.teks-judul h2 {
+    color: var(--warna-font-judul);
+    font-size: 2.5rem;
+    font-family: var(--font-judul);
+    margin-bottom: 7px;
+}
+.teks-judul p {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+.teks-judul p a {
+    font-family: var(--font-teks);
+    font-size: 1.2rem;
+    color: rgb(135, 103, 64);
+    text-decoration: none;
+}
+.teks-judul p a:hover {
+    color: rgb(82, 59, 32);
+    text-decoration: underline;
+}
+.teks-judul p a::after {
+    content: " ➜";
+    transition: all 0.3s;
+    display: inline-block;
+    margin-left: 7px;
+}
+.teks-judul p a:hover::after {
+    transform: translateX(3px);
+}
+.wadah-utama-kucing {
+   display: inline-block;
+   margin-bottom: 30px;
+}
+.wadah-perfoto-kucing {
+    background-color: rgb(75, 49, 15);
+    padding: 18px;
+    display: inline-block;
+    width: auto;
+    margin: 40px 0 18px 105px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+.wadah-perfoto-kucing:hover {
+    scale: 1.1;
+    box-shadow: 0 10px 12px black;
+}
+.wadah-perfoto-kucing img {
+    width: 280px;
+    border-radius: 10px;
+}
+.nama-kucing {
+    font-family: var(--font-judul);
+    font-size: 2.4rem;
+    margin-bottom: 6px;
+    color: white;
+}
+.umur-kucing, .jenis-kelamin-jantan, .jenis-kelamin-betina {
+    font-family: var(--font-teks);
+    font-size: 1.2rem;
+    display: inline-block;
+}
+ .umur-kucing {
+    color: white;
+} 
+.jenis-kelamin-jantan {
+    margin-left: 18px;
+    background-color: rgb(139, 206, 245);
+    padding: 6px;
+    border-radius: 10px;
+    color: rgb(21, 21, 157);
+    font-weight: bold;
+}
+.jenis-kelamin-betina {
+    margin-left: 18px;
+    background-color: pink;
+    padding: 6px;
+    border-radius: 10px;
+    color: rgb(187, 9, 98);
+    font-weight: bold;
+}
+.jenis-kucing {
+    color: rgba(255, 255, 255, 0.801);
+    font-family: var(--font-teks);
+    margin-top: 7px;
+}
+
+/* GALERI */
+.pembungkus-utama-galeri {
+    margin-top: 10%;
+    width: auto;
+    height: auto;
+    padding: 1px;
+}
+.galeri-kucing {
+    margin-top: 40px;
+}
+.pembungkus-utama-galeri img {
+    width: 11.8%;
+    margin: 20px 0 0 27px;
+    padding: 6px;
+    border-radius: 42% 42% 0 0;
 }
