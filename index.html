@@ -4,11 +4,12 @@ CATATAN PROJEK:
 Ini adalah web pengadopsian kucing. Kalau masih ada cukup waktu saya usahakan webnya jadi 
 responsif. Web ini hanya front-end nya saja, nga sama back-end. 
 
-Hari ini selesai ngerjain bagian Kucing Tersedia sama Galeri. Neks mau ngerjain formulir adops nya
-dan nambahin hiasan lain kalo rupanya terlalu sepi, jadi biar estetik gitu.
+Hari ini nambahin bagian persyaratan dan persetujuan sama formulir adopsi,
+yng persetujuan dan persyaratan itu mukin bakal dibagusin lagi karena masih kurang enak aja gitu keliatanya, 
+untk formulir juga masih mau dibagusin lagi dan hari ini untuk form blum sempet selesai.
 
 PROGRES MATERI CSS:
-Sekarang (KAMIS, 03-12-2026) baru nyampe The Box Model-->
+Sekarang (JUMAT, 03-12-2026) baru nyampe Flexbox-->
 
 <!DOCTYPE html>
 <html lang="id">
@@ -25,7 +26,7 @@ Sekarang (KAMIS, 03-12-2026) baru nyampe The Box Model-->
             <ul>
                 <li><a href="#beranda">Beranda</a></li>
                 <li><a href="#kucing-tersedia">Kucing Tersedia</a></li>
-                <li><a href="">Adopsi</a></li>
+                <li><a href="#adopsi">Adopsi</a></li>
                 <li><a href="#galeri">Galeri</a></li>
                 <li><a href="#tentang-kami">Tentang Kami</a></li>
                 <li><a href="">Lokasi</a></li>
@@ -84,7 +85,7 @@ Sekarang (KAMIS, 03-12-2026) baru nyampe The Box Model-->
                 </div>
                 <div class="wadah-perfoto-kucing">
                     <img src="/adopsi_kucing/asset/img/kucing_kucing/kucing3-luna.jpeg" alt="Kucing anggora, warna abu miks.">
-                    <p class="nama-kucing">Lulu</p>
+                    <p class="nama-kucing">Luna</p>
                     <p class="umur-kucing">1 Tahun</p>
                     <p class="jenis-kelamin-betina">Betina</p>
                     <p class="jenis-kucing">Anggora</p>
@@ -154,6 +155,75 @@ Sekarang (KAMIS, 03-12-2026) baru nyampe The Box Model-->
                 </div>
             </div>
         </section>
+
+        <!-- PERSYARATAN DAN PERSETUJUAN -->
+         <section>
+            <div>
+            <div class="pembungkus-judul-persyaratan-dan-persetujuan">
+                <h2>Persyaratan dan Persetujuan</h2>
+            </div>
+            <div class="wadah-persyaratan-persetujuan">
+                <h3><span>1. </span> Kesiapan Transportasi yang Aman</h3>
+                <p>Adopter diwajibkan membawa <strong>kandang</strong> atau <strong>tas kucing (pet carrier)</strong> sendiri yang layak dan aman saat melakukan penjemputan. Jika belum memiliki, adopter dapat membeli kandang langsung di tempat kami untuk memastikan perjalanan pulang kucing berjalan nyaman dan aman tanpa risiko stres di jalan.</p>
+                <h3><span>2. </span> Komitmen Kesejahteraan & Perlindungan Hukum Hewan</h3>
+                <p>Adopter wajib merawat kucing dengan penuh kasih sayang, menyediakan makanan yang layak, serta menjaga kesehatannya. Perlu diketahui bahwa segala bentuk penganiayaan, penelantaran, atau penyalahgunaan hewan peliharaan memiliki konsekuensi hukum yang tegas di Indonesia, sebagaimana diatur dalam <strong>Undang-Undang No. 41 Tahun 2014 tentang Peternakan dan Kesehatan Hewan</strong> serta <strong>Pasal 302 KUHP</strong>. MeowsIka tidak akan segan menindak tegas pihak yang melanggar komitmen kesejahteraan hewan ini.</p>
+                <h3><span>3. Keterbukaan & Pemantauan Berkala Selama 3 Bulan</span></h3>
+                <p>Adopter bersedia memberikan kabar atau update kondisi terbaru kucing secara rutin satu minggu sekali selama masa adaptasi 3 bulan pertama melalui WhatsApp. Setiap laporan wajib menyertakan nama adopter, nama kucing, serta foto kartu/kertas bukti adopsi yang diberikan oleh MeowSika saat penjemputan. Lampiran kertas bukti ini wajib disertakan untuk memastikan validitas data dan mencegah kesalahan pencatatan atau klaim dari pihak luar. <a href="https://wa.me/082120025508">📱Klik di sini</a> <br> untuk mengirim laporan pemantauan berkala via WhatsApp</p>
+            </div>
+         </section>
+
+        <!-- FORMULIR ADOPSI -->
+         <section id="adopsi">
+            <form class="form-adopsi">
+                <div class="teks-judul">
+                <h2>Adopsi</h2>
+                <p>Bawa pulang temang kecilmu dengan isi formuilir di bawah.</p>
+                </div>
+                <div class="bg-form">
+                <fieldset>
+                    <legend>DATA DIRI</legend>
+                    <label for="nama-lengkap">Nama Lengkap: </label>
+                    <input type="text" name="nama_lengkap" id="nama-lengkap" required>
+                    <label for="nomor-tlp">Nomor Telepon Aktif: </label>
+                    <input type="number" name="nomor_tlp" id="nomor-tlp" required>
+                    <label for="email">Email Aktif: </label>
+                    <input type="email" name="email" id="email" required>
+                    <div class="radio">
+                    <label for="jenis-kelamin">Jenis Kelamin (Opsional): </label>
+                    <input type="radio" id="jenis-kelamin" name="jenis_kelamin_perempuan">Perempuan
+                    <input type="radio" id="jenis_kelamin" name="jenis_kelamin_laki">Laki-Laki
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>ADOPSI</legend>
+                    <label for="nama-kucing">Nama Kucing: </label>
+                    <select name="nama_kucing" id="nama-kucing" required>
+                        <option value="">------Pilih Kucing------</option>
+                        <option value="">Dion (♂️ Jantan)</option>
+                        <option value="">Nolan (♂️ Jantan)</option>
+                        <option value="">Luna (♀️ Betina)</option>
+                        <option value="">Olen (♀️ Betina)</option>
+                        <option value="">Ireng (♀️ Betina)</option>
+                        <option value="">Cia (♀️ Betina)</option>
+                        <option value="">Gemoy (♂️ Jantan)</option>
+                        <option value="">Biscuit (♀️ Betina)</option>
+                    </select>
+                    <label for="alasan-mengadopsi">Apa Alasanmu Ingin Mengadopsinya?</label>
+                    <textarea name="alasan_mengadopsi" id="alasan-mengadopsi" required></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>WAKTU TEMU</legend>
+                    <label for="tanggal">Tangal: </label>
+                    <input type="date" id="tanggal" name="tanggal" required>
+                    <label for="waktu">Waktu: </label>
+                    <input type="time" id="waktu" name="waktu" required>
+                    <label for=""></label>
+                </fieldset>
+                </div>
+            </form>
+         </section>
     </main>
 </body>
 </html>
