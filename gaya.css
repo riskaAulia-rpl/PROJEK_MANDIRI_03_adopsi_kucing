@@ -1,10 +1,10 @@
 * {
     margin: 0;
-    padding: 0
+    padding: 0;
 }
 :root {
     --warna-utama1-cerah: rgb(255, 242, 225);
-    --warna-utama2-coklat: rgba(251, 216, 176, 0.368);
+    --warna-utama2-coklat: rgba(251, 216, 176, 0.368); 
     --warna-font-judul: hsl(27, 90%, 16%);
     --warna-coksu-light: rgb(82, 57, 24);
     --font-judul: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -21,6 +21,7 @@ header {
     height: 1000px;
     border-radius: 0 0 70px 70px;
     padding-top: 1.3%;
+    filter: hue-rotate(5deg);
 }
 nav {
     width: auto; 
@@ -167,26 +168,27 @@ h1, h1 + p, .btn-temukan-sekarang {
 
 /* CUKING-CUKING */
 .pembungkus-utama-kucing-tersedia {
-    background-color: rgba(251, 216, 176, 0.368);
+    background-color: var(--warna-utama2-coklat);
     height: 30%;
-    width: 96%;
-    margin: 10% 0 0 1.7%;
+    width: 90%;
+    margin: 10% 0 0 4.7%;
     padding: 5px;
     border-radius: 40px;
 }
 .teks-judul {
     text-align: center;
     padding: 10px;
+    color: var(--warna-font-judul);
 }
 .teks-judul h2 {
-    color: var(--warna-font-judul);
     font-size: 2.5rem;
     font-family: var(--font-judul);
     margin-bottom: 7px;
 }
 .teks-judul p {
-    font-size: 1.3rem;
     margin-bottom: 5px;
+    color: var(--warna-font-judul);
+    font-size: 1.3rem;
 }
 .teks-judul p a {
     font-family: var(--font-teks);
@@ -216,7 +218,7 @@ h1, h1 + p, .btn-temukan-sekarang {
     padding: 18px;
     display: inline-block;
     width: auto;
-    margin: 40px 0 18px 105px;
+    margin: 40px 0 18px 85px;
     border-radius: 20px;
     transition: all 0.3s;
 }
@@ -279,4 +281,102 @@ h1, h1 + p, .btn-temukan-sekarang {
     margin: 20px 0 0 27px;
     padding: 6px;
     border-radius: 42% 42% 0 0;
+    /* border-radius: 32% 0 32% 0; */
+}
+
+/* PERSYARATAN DAN PERSETUJUAN */
+.pembungkus-judul-persyaratan-dan-persetujuan {
+    background-color: var(--warna-utama2-coklat);
+    width: 35%;
+    margin-top: 20%;
+    margin-left: auto;
+    border-radius: 48% 0 0 48%;
+    display: flex;
+}
+.pembungkus-judul-persyaratan-dan-persetujuan h2 {
+    text-align: center;
+    padding: 22%;
+    color: var(--warna-font-judul);
+    font-size: 2.9rem;
+    font-family: var(--font-judul);
+    margin-bottom: 7px;
+}
+.wadah-persyaratan-persetujuan {
+    width: 57%;
+    padding: 10px;
+    margin-left: 2%;
+    margin-top: -28.5%;
+}
+.wadah-persyaratan-persetujuan h3 {
+    color: var(--warna-font-judul);
+    font-family: var(--font-judul);
+    font-size: 1.3rem;
+    padding: 11px;
+    background-color: rgb(206, 248, 143);
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+.wadah-persyaratan-persetujuan p {
+    color: var(--warna-coksu-light);
+    font-family: var(--font-teks);
+    width: auto;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+}
+strong {
+    color: rgba(168, 32, 8, 0.963);
+}
+
+/* FORM ADOPSI */
+.form-adopsi {
+    height: auto;
+    background-color: var(--warna-utama1-cerah);
+    margin-top: 10%;
+    padding: 40px;
+}
+.bg-form {
+    background-color: rgb(75, 49, 15);
+    width: 40%;
+    height: auto;
+    padding: 25px;
+    margin: 2% auto;
+    border-radius: 7%;
+}
+.wadah-persyaratan-persetujuan p a {
+    text-decoration: none;
+}
+.wadah-persyaratan-persetujuan p a:hover {
+    color: green;
+}
+fieldset {
+    margin: 1.1% auto;
+    padding: 30px;
+    border: none;
+    width: 86%;
+    border-radius: 40px;
+    background-color: var(--warna-utama1-cerah);
+}
+legend {
+    font-size: 1.7rem;
+    font-family: var(--font-judul);
+}
+label {
+    font-family: var(--font-teks);
+}
+input[type="text"], input[type="email"], input[type="number"], input[type="date"], input[type="time"], select {
+    display: block;
+    width: 99.8%;
+    height: 30px;
+    margin-bottom: 20px;
+}
+textarea {
+    display: block;
+    width: 99.8%;
+    height: 76px;
+    margin-bottom: 20px;
+}
+.radio input {
+    display: inline-block;
 }
