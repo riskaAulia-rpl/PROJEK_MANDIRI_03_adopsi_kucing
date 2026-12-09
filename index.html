@@ -4,12 +4,12 @@ CATATAN PROJEK:
 Ini adalah web pengadopsian kucing. Kalau masih ada cukup waktu saya usahakan webnya jadi 
 responsif. Web ini hanya front-end nya saja, nga sama back-end. 
 
-Hari ini nambahin bagian persyaratan dan persetujuan sama formulir adopsi,
-yng persetujuan dan persyaratan itu mukin bakal dibagusin lagi karena masih kurang enak aja gitu keliatanya, 
-untk formulir juga masih mau dibagusin lagi dan hari ini untuk form blum sempet selesai.
+Hari ini cuma percantik desain form, masih ada yang belum selesai yaitu bagian input radio,
+soalnya mulai start ngerjain jam 7-an karena kebetulan hari terakhir retreat (rabu)
+baru pulang jam setengah 5-an, pulang2 badan pada pegel banget.
 
 PROGRES MATERI CSS:
-Sekarang (JUMAT, 03-12-2026) baru nyampe Flexbox-->
+(RABU, 09-12-2026) Flexbox bagian Review -->
 
 <!DOCTYPE html>
 <html lang="id">
@@ -181,43 +181,43 @@ Sekarang (JUMAT, 03-12-2026) baru nyampe Flexbox-->
                 </div>
                 <div class="bg-form">
                 <fieldset>
-                    <legend>DATA DIRI</legend>
-                    <label for="nama-lengkap">Nama Lengkap: </label>
+                    <h3><i class="fa-solid fa-user"></i>DATA DIRI</h3>
+                    <label for="nama-lengkap">Nama Lengkap</label>
                     <input type="text" name="nama_lengkap" id="nama-lengkap" required>
-                    <label for="nomor-tlp">Nomor Telepon Aktif: </label>
+                    <label for="nomor-tlp">Nomor Telepon Aktif</label>
                     <input type="number" name="nomor_tlp" id="nomor-tlp" required>
-                    <label for="email">Email Aktif: </label>
+                    <label for="email">Email Aktif</label>
                     <input type="email" name="email" id="email" required>
                     <div class="radio">
-                    <label for="jenis-kelamin">Jenis Kelamin (Opsional): </label>
-                    <input type="radio" id="jenis-kelamin" name="jenis_kelamin_perempuan">Perempuan
-                    <input type="radio" id="jenis_kelamin" name="jenis_kelamin_laki">Laki-Laki
+                    <label for="jenis-kelamin">Jenis Kelamin (Opsional)</label>
+                    <input type="radio" id="jenis-kelamin" name="jenis_kelamin_perempuan"><p>Perempuan</p>
+                    <input type="radio" id="jenis_kelamin" name="jenis_kelamin_laki"><p>Laki-Laki</p>
                     </div>
                 </fieldset>
 
                 <fieldset>
-                    <legend>ADOPSI</legend>
-                    <label for="nama-kucing">Nama Kucing: </label>
+                     <h3><i class="fa-solid fa-cat"></i>ADOPSI</h3>
+                    <label for="nama-kucing">Nama Kucing</label>
                     <select name="nama_kucing" id="nama-kucing" required>
                         <option value="">------Pilih Kucing------</option>
-                        <option value="">Dion (♂️ Jantan)</option>
-                        <option value="">Nolan (♂️ Jantan)</option>
-                        <option value="">Luna (♀️ Betina)</option>
-                        <option value="">Olen (♀️ Betina)</option>
-                        <option value="">Ireng (♀️ Betina)</option>
-                        <option value="">Cia (♀️ Betina)</option>
-                        <option value="">Gemoy (♂️ Jantan)</option>
-                        <option value="">Biscuit (♀️ Betina)</option>
+                        <option value="dion">Dion (♂️ Jantan)</option>
+                        <option value="nolan">Nolan (♂️ Jantan)</option>
+                        <option value="luna">Luna (♀️ Betina)</option>
+                        <option value="olen">Olen (♀️ Betina)</option>
+                        <option value="ireng">Ireng (♀️ Betina)</option>
+                        <option value="cia">Cia (♀️ Betina)</option>
+                        <option value="gemoy">Gemoy (♂️ Jantan)</option>
+                        <option value="biscuit">Biscuit (♀️ Betina)</option>
                     </select>
-                    <label for="alasan-mengadopsi">Apa Alasanmu Ingin Mengadopsinya?</label>
+                    <label for="alasan-mengadopsi" class="alasan-mengadopsi">Apa Alasanmu Ingin Mengadopsinya?</label>
                     <textarea name="alasan_mengadopsi" id="alasan-mengadopsi" required></textarea>
                 </fieldset>
 
                 <fieldset>
-                    <legend>WAKTU TEMU</legend>
-                    <label for="tanggal">Tangal: </label>
+                    <h3><i class="fa-solid fa-clock"></i>WAKTU TEMU</h3>
+                    <label for="tanggal">Tangal</label>
                     <input type="date" id="tanggal" name="tanggal" required>
-                    <label for="waktu">Waktu: </label>
+                    <label for="waktu">Waktu</label>
                     <input type="time" id="waktu" name="waktu" required>
                     <label for=""></label>
                 </fieldset>
