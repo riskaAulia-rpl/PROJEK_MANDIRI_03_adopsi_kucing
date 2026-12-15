@@ -165,6 +165,7 @@ h1, h1 + p, .btn-temukan-sekarang {
 }
 .pita {
     font-size: 2rem;
+    color: rgb(75, 49, 15);
 }
 
 /* CUKING-CUKING */
@@ -351,7 +352,8 @@ strong {
 .form-adopsi {
     height: auto;
     background-color: var(--warna-utama1-cerah);
-    margin: 9% 0;
+    margin-top: 9%;
+    margin-bottom: 10%;
     padding: 40px;
 }
 .bg-form {
@@ -463,6 +465,7 @@ form button:active {
 .wadah-utama-testimonial {
     display: flex;
     margin-top: 2%;
+    margin-bottom: 10%;
     justify-content: space-evenly;
     align-items: flex-start;
 }
@@ -513,4 +516,54 @@ form button:active {
     font-family: var(--font-judul);
     font-weight: 460;
     color: var(--warna-font-judul);
+}
+
+/* TIM KAMI */
+.wadah-utama-tim-kami {
+    margin-top: 4%;
+    margin-bottom: 10%;
+    display: flex;
+    justify-content: space-evenly;
+    font-family: var(--font-teks);
+}
+.perkotak-tim-kami {
+    background-color: var(--warna-utama2-coklat);
+    padding: 5px;
+    box-sizing: border-box;
+    padding: 1.5%;
+    width: 396px;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0 0 2px rgba(223, 127, 31, 0.679);
+    color: rgb(75, 49, 15);
+}
+.font-Jua {
+    font-family: "Jua", sans-serif;
+    font-weight: 500;
+    font-size: 2rem;
+}
+.perkotak-tim-kami img {
+    width: 100%;
+    border-radius: 50% 50% 0 0;
+    padding: 2px;
+    margin: 0;
+}
+.perkotak-tim-kami .nama-pengurus {
+    padding: 7px;
+    margin: 10px auto 0 auto;
+    border-radius: 20px;
+}
+.perkotak-tim-kami .bagian-kerja {
+    background-color: rgba(75, 49, 15, 0.915);
+    color: white;
+    padding: 6px;
+    font-size: 1.1rem;
+    border-radius: 15px;
+    width: 65%;
+    margin: auto auto 1.5rem auto;
+}
+.perkotak-tim-kami .moto-pengurus {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 6px;
 }
