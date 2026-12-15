@@ -4,10 +4,11 @@ CATATAN PROJEK:
 Ini adalah web pengadopsian kucing. Kalau masih ada cukup waktu saya usahakan webnya jadi 
 responsif. Web ini hanya front-end nya saja, nga sama back-end. 
 
-Target berikutnya mau bikin bagian Tim Kami, isinya petugas2 yg ngurus kucing.
+Hari ini ngerjain tim kami, desainnya udah selesai, tinggal nunggu dari temen2ku yang mau 
+ikut masuk jadi tim. Lanjutan kebawahnya mau ditambahin maps (lokasi).
 
 PROGRES MATERI CSS:
-(SENIN, 14-12-2026) Typography bagian lab build a newspaper article-->
+(SELASA, 15-12-2026) Typography bagian Lab Build a newspaper article-->
 
 <!DOCTYPE html>
 <html lang="id">
@@ -17,6 +18,10 @@ PROGRES MATERI CSS:
     <title>Adopsi Kucing</title>
     <link rel="stylesheet" href="gaya.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- goggle fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 </head>
 <body>
     <header id="beranda">
@@ -190,7 +195,6 @@ PROGRES MATERI CSS:
                     <input type="radio" id="jenis-kelamin-perempuan" name="jenis_kelamin_perempuan" value="perempuan"><span class="kelamin">Perempuan</span>
                     <label for="jenis-kelamin-laki"></label>
                     <input type="radio" id="jenis-kelamin-laki" name="jenis_kelamin_laki" value="laki-laki"><span class="kelamin">Laki-Laki</span>
-
                     <!-- <label for="jenis-kelamin-perempuan" class="kusus-kelamin">Jenis Kelamin (Opsional)</label>
                     <select name="jenis_kelamin" id="jenis-kelamin">
                         <option value="">--Pilih Jenis Kelamin--</option>
@@ -198,7 +202,6 @@ PROGRES MATERI CSS:
                         <option value="laki-laki">Laki-Laki</option>
                     </select> -->
                 </fieldset>
-
                 <fieldset>
                      <h3><i class="fa-solid fa-cat"></i>ADOPSI</h3>
                     <label for="nama-kucing">Nama Kucing</label>
@@ -216,7 +219,6 @@ PROGRES MATERI CSS:
                     <label for="alasan-mengadopsi">Apa Alasanmu Ingin Mengadopsinya?</label>
                     <textarea name="alasan_mengadopsi" id="alasan-mengadopsi" required placeholder="Ingin punya teman kamar..."></textarea>
                 </fieldset>
-
                 <fieldset>
                     <h3><i class="fa-solid fa-clock"></i>WAKTU TEMU</h3>
                     <label for="tanggal">Tangal</label>
@@ -235,9 +237,7 @@ PROGRES MATERI CSS:
                 <h2>Testimonial</h2>
                 <p>Ulasan terbaru dari pelanggan yang pernah adopsi di tempat kami.</p>
                 </div>
-
             <div class="wadah-utama-testimonial">
-
                 <div class="perkotak-ulasan">
                     <img src="asset/img/testimoni/1.jpeg" alt="" class="img-ulasan">
                     <div class="isi-ulasan">
@@ -265,16 +265,61 @@ PROGRES MATERI CSS:
                     <img src="asset/img/testimoni/3.jpeg" alt="" class="img-ulasan">
                     <div class="isi-ulasan">
                         <p class="bintang">⭐ ⭐ ⭐ ⭐ ⭐</p>
-                        <p class="ulasan">" Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <p class="ulasan">" Pengalaman pertama adopsi di sini dan langsung puas. Tempatnya bersih, elegan,  jadi bikin makin yakin buat bawa pulang satu. Terimakasih banyak</p>
                     </div>
                     <div class="akun-penggulas">
                         <img src="asset/img/testimoni/1.jpeg" alt="">
                         <p>Riska Aulia</p>
                     </div>
                 </div>
-
             </div>
-            
+          </section>
+
+          <section>
+            <div class="teks-judul">
+                <h2>Tim Kami</h2>
+                <p>Tim perawat anabul sebelum pulang ke rumah barunya.</p>
+            </div>
+              <div class="wadah-utama-tim-kami">
+                
+                <div class="perkotak-tim-kami">
+                    <img src="asset/img/tim_kami/nazwa.jpeg" alt="">
+                    <div class="info-tim">
+                    <p class="nama-pengurus font-Jua">Nazwa Febriyani</p>
+                    <p class="bagian-kerja">Kesehatan dan Psikiater</p>
+                    <p class="moto-pengurus">Nunggu dari nazwa...</p>
+                    <p class="pita">────୨ৎ────</p>
+                    </div>
+                </div>
+                <div class="perkotak-tim-kami">
+                    <img src="asset/img/ris.jpeg" alt="">
+                    <div class="info-tim">
+                    <p class="nama-pengurus font-Jua">Nama pengurus</p>
+                    <p class="bagian-kerja">Daily Care</p>
+                    <p class="moto-pengurus">Nunggu temen yg mau...</p>
+                    <p class="pita">────୨ৎ────</p>
+                    </div>
+                </div>
+                <div class="perkotak-tim-kami">
+                    <img src="asset/img/ris.jpeg" alt="">
+                    <div class="info-tim">
+                    <p class="nama-pengurus font-Jua">Nama pengurus</p>
+                    <p class="bagian-kerja">Daily Care</p>
+                    <p class="moto-pengurus">Nunggu temen yg mau...</p>
+                    <p class="pita">────୨ৎ────</p>
+                    </div>
+                </div>
+                <div class="perkotak-tim-kami">
+                    <img src="asset/img/ris.jpeg" alt="">
+                    <div class="info-tim">
+                    <p class="nama-pengurus font-Jua">Nama pengurus</p>
+                    <p class="bagian-kerja">Daily Care</p>
+                    <p class="moto-pengurus">Nunggu temen yg mau...</p>
+                    <p class="pita">────୨ৎ────</p>
+                    </div>
+                </div>
+
+              </div>
           </section>
     </main>
 </body>
