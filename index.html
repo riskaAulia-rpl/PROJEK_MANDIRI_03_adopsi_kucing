@@ -3,11 +3,11 @@
 CATATAN PROJEK:
 Ini adalah web pengadopsian kucing. Web ini hanya front-end nya saja, nga sama back-end. 
 
-Hari ini ngerjain tambilan mobile sampe bagian persyaratan. Besok mau lanjut
-benerin lagi.
+Hari ini lanjut benerin tampilan mobile sampe tim kami, serta nambahin lokasi dan 
+foooter (belum responsif)
 
 PROGRES MATERI CSS:
-(RABU, 23-12-2026) Responsive Design bagian workshop-->
+(KAMIS, 24-12-2026) Variables -->
 
 <!DOCTYPE html>
 <html lang="id">
@@ -31,8 +31,8 @@ PROGRES MATERI CSS:
                 <li><a href="#adopsi">Adopsi</a></li>
                 <li><a href="#galeri">Galeri</a></li>
                 <li><a href="#tentang-kami">Tentang Kami</a></li>
-                <li><a href="">Lokasi</a></li>
-                <li><a href="">Kontak</a></li>
+                <li><a href="#lokasi">Lokasi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
             </ul>
         </nav>
         <img src="asset/img/logo.png" alt="logo" class="logo">
@@ -191,7 +191,7 @@ PROGRES MATERI CSS:
                     <input type="number" name="nomor_tlp" id="nomor-tlp" required placeholder="0821 2002 ...">
                     <label for="email">Email Aktif</label>
                     <input type="email" name="email" id="email" required placeholder="riskaaulia@gmail.com">
-                    <label for="jenis-kelamin-perempuan" class="kusus-kelamin">Jenis Kelamin (Opsional)</label>
+                    <label for="jenis-kelamin-perempuan jenis-kelamin-laki" class="kusus-kelamin">Jenis Kelamin (Opsional)</label>
                     <input type="radio" id="jenis-kelamin-perempuan" name="jenis_kelamin_perempuan" value="perempuan"><span class="kelamin">Perempuan</span>
                     <label for="jenis-kelamin-laki"></label>
                     <input type="radio" id="jenis-kelamin-laki" name="jenis_kelamin_laki" value="laki-laki"><span class="kelamin">Laki-Laki</span>
@@ -319,9 +319,35 @@ PROGRES MATERI CSS:
                     <p class="pita">────୨ৎ────</p>
                     </div>
                 </div>
-
               </div>
           </section>
+
+          <!-- LOKASI -->
+          <section id="lokasi">
+            <div class="teks-judul">
+                <h2>Lokasi</h2>
+                <p>
+                Lorem ipsum dolor sit amet.</p>
+            </div>
+            <div class="wadah-utama-maps-dan-potret">
+            <div class="bg-maps">
+            <iframe class="maps-lokasi" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.8500964631785!2d107.86850117356045!3d-6.283428093705396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e694fed4e4358bf%3A0xc0ad2e602269f849!2sSMK%20Negeri%201%20Pusakanagara!5e0!3m2!1sid!2sid!4v1798094190398!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <div class="wadah-utama-foto-lokasi">
+                <img class="paling-gde" src="asset/img/potret_bagian/potret_outside.png" alt="Potret luar meowsika.">
+               <div class="wadah-utama-3-foto">
+                <img class="tiga-foto" src="asset/img/potret_bagian/depan.jpeg" alt="Bagian depan meowiska.">
+                <img class="tiga-foto" src="asset/img/potret_bagian/playground.jpeg" alt="Bagian playground kucing.">
+                <img class="tiga-foto" src="asset/img/potret_bagian/kandang.jpeg" alt="Bagian kandang kucing.">
+               </div>
+            </div>
+            </div>
+          </section>
+
+          <!-- FOOTER -->
+           <footer id="kontak">
+            <img src="asset/img/logo3.png" alt="Logo tulisan MeowsIka">
+           </footer>
     </main>
 </body>
 </html>
