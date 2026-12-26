@@ -3,11 +3,12 @@
 CATATAN PROJEK:
 Ini adalah web pengadopsian kucing. Web ini hanya front-end nya saja, nga sama back-end. 
 
-Hari ini lanjut benerin tampilan mobile sampe tim kami, serta nambahin lokasi dan 
-foooter (belum responsif)
+Hari ini nyelesaiin bagian footer, benerin mobilenya lokasi dan footer, nambahin 3 kartu 
+total di halaman kucing-tersedia.html, dan nambahin halaman pengembalian-kucing.html
+(belum selesai semua, baru nyampe langkah2 pengemabaliaannya aja).
 
 PROGRES MATERI CSS:
-(KAMIS, 24-12-2026) Variables -->
+(JUMAT, 25-12-2026) Variables -->
 
 <!DOCTYPE html>
 <html lang="id">
@@ -331,7 +332,7 @@ PROGRES MATERI CSS:
             </div>
             <div class="wadah-utama-maps-dan-potret">
             <div class="bg-maps">
-            <iframe class="maps-lokasi" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.8500964631785!2d107.86850117356045!3d-6.283428093705396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e694fed4e4358bf%3A0xc0ad2e602269f849!2sSMK%20Negeri%201%20Pusakanagara!5e0!3m2!1sid!2sid!4v1798094190398!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe class="maps-lokasi" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.8500964631785!2d107.86850117356045!3d-6.283428093705396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e694fed4e4358bf%3A0xc0ad2e602269f849!2sSMK%20Negeri%201%20Pusakanagara!5e0!3m2!1sid!2sid!4v1798094190398!5m2!1sid!2sid" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
             <div class="wadah-utama-foto-lokasi">
                 <img class="paling-gde" src="asset/img/potret_bagian/potret_outside.png" alt="Potret luar meowsika.">
@@ -346,7 +347,47 @@ PROGRES MATERI CSS:
 
           <!-- FOOTER -->
            <footer id="kontak">
+            <div class="wadah-utama-footer">
+            <div class="footer-img-deskrip">
             <img src="asset/img/logo3.png" alt="Logo tulisan MeowsIka">
+            <p class="footer-teks">Tempat awal kisah sahabat kecilmu. Menyelamatkan, merawat, dan mencarikan keluarga baru untuk kucing terlantar.</p>
+            <div class="footer-medsos">
+                <a href="https://www.youtube.com/@bocilpapahbrandoo" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@_riska_aulia" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/rincess1075" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            </div>
+                <div class="footer-jelajahi">
+                    <p>JELAJAHI <br><span class="pita-cerah">────୨ৎ────</span></p>
+                    <ul>
+                      <li><a href="#beranda">Beranda</a></li>
+                      <li><a href="#kucing-tersedia">Kucing Tersedia</a></li>
+                      <li><a href="#adopsi">Adopsi</a></li>
+                      <li><a href="#galeri">Galeri</a></li>
+                      <li><a href="#tentang-kami">Tentang Kami</a></li>
+                      <li><a href="#lokasi">Lokasi</a></li>
+                      <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-kontak-kami">
+                    <p>KONTAK KAMI <br><span class="pita-cerah">────୨ৎ────</span></p>
+                    <ul>
+                      <li><i class="fa-solid fa-envelope"></i><a href="">Email: <br>riskaaulia3838@gmail.com</a></li> <br>
+                      <li><i class="fa-brands fa-whatsapp"></i><a href=""> WhatsApp: <br>0821-xxxx-xxxx</a></li>
+                    </ul>
+                </div>
+                <div class="footer-bantuan">
+                    <p>BANTUAN <br><span class="pita-cerah">────୨ৎ────</span></p>
+                    <ul>
+                      <li><a href="pengembalian-kucing.html">Pengembalian Kucing</a></li>
+                      <li><a href="">Cara Adopsi</a></li>
+                      <li><a href="">Cara Donasi</a></li>
+                      <li><a href="">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgb(255, 242, 225)" d="M0,288L34.3,293.3C68.6,299,137,309,206,309.3C274.3,309,343,299,411,293.3C480,288,549,288,617,272C685.7,256,754,224,823,224C891.4,224,960,256,1029,256C1097.1,256,1166,224,1234,213.3C1302.9,203,1371,213,1406,218.7L1440,224L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+
            </footer>
     </main>
 </body>
