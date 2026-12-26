@@ -11,6 +11,7 @@
     --font-judul: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --font-teks: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
+/* GAYANYA index.html */
 body {
     background-color: var(--warna-utama1-cerah);
 }
@@ -44,14 +45,14 @@ li a {
     padding-bottom: 50px;
     transition: all 0.2s;
 }
-li a:hover {
+:is(li a, .footer-jelajahi li a):hover {
     color: rgb(207, 167, 113);
     text-decoration: underline;
 }
-li a:focus {
+:is(li a, .footer-jelajahi li a)::focus {
     color: rgb(233, 164, 52);
 }
-li a:active {
+:is(li a, .footer-jelajahi li a)::active {
     color: rgb(216, 130, 9);
 }
 .logo {
@@ -72,7 +73,7 @@ h1 + p {
     font-family: var(--font-teks);
     color: var(--warna-font-judul);
 }
-.btn-temukan-sekarang {
+.btn-temukan-sekarang, .btn-temukan-sekarang { 
     background-color: hsla(83, 57%, 25%, 0.827);
     font-family: var(--font-judul);
     border-radius: 60px;
@@ -102,7 +103,7 @@ h1, h1 + p, .btn-temukan-sekarang {
     margin-top: 10px;
     margin-bottom: 12px;
 }
-.btn-temukan-sekarang a {
+:is(.btn-kembali, .btn-temukan-sekarang) a {
     text-decoration: none;
     color: white;
 }
@@ -168,8 +169,38 @@ h1, h1 + p, .btn-temukan-sekarang {
     font-size: 2rem;
     color: rgb(75, 49, 15);
 }
+.pita-cerah {
+    font-size: 1.5rem;
+    color: white;
+}
 
 /* CUKING-CUKING */
+/* kartu penghitung total (halaman kucing-tersedia.html)  */
+.wadah-utama-3-kartu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    box-sizing: border-box;
+}
+.kartu {
+    background-color: rgb(75, 49, 15);
+    width: 18%;
+    margin-top: 5%;
+    margin-bottom: 2%;
+    padding: 2%;
+    border-radius: 3rem;
+    color: white;
+    font-family: var(--font-judul);
+}
+.wadah-utama-3-kartu .total {
+    font-size: 3rem;
+    padding-bottom: 1.1rem;
+}
+.wadah-utama-3-kartu p {
+    font-size: 1.4rem;
+}
+/* END kartu penghitung total (halaman kucing-tersedia.html)  */
+
 .pembungkus-utama-kucing-tersedia {
     background-color: var(--warna-utama2-coklat);
     height: 30%;
@@ -584,7 +615,6 @@ form button:active {
     background-color: rgb(75, 49, 15);
     padding: 2%;
     margin-top: 3%;
-    /* margin-bottom: 40%; */
     width: 50%;
     border-radius: 25px;
     margin-left: 2%;
@@ -627,17 +657,163 @@ form button:active {
 /* FOOTER */
 footer {
     background-color: rgb(75, 49, 15);
+    /* padding-bottom: 10%; */
 }
+.wadah-utama-footer {
+    display: flex;
+    flex-direction: row;
+    color: white;
+}
+.footer-img-deskrip {
+    text-align: center;
+    padding-top: 5%;
+    margin-left: -6%;
+} 
 footer img  {
-    width: 18%;
-    padding: 5%;
+    width: 50%;
 }
+.footer-teks {
+    font-style: normal;
+    width: 44%;
+    font-family: var(--font-teks);
+    padding: 0 0 5% 30%;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+.footer-medsos a {
+    color: white;
+    padding: 3%;
+    font-size: 2rem;
+}
+.footer-jelajahi, .footer-kontak-kami, .footer-bantuan {
+    margin-top: 8%;
+    margin-right: 10%;
+    white-space: nowrap;
+}
+.wadah-utama-footer p {
+    font-family: var(--font-judul);
+    font-size: 1.4rem;
+    text-align: center;
+}
+.wadah-utama-footer ul {
+    list-style: none;
+    padding-top: 7%;
+}
+.wadah-utama-footer ul a {
+    text-decoration: none;
+    color: white;
+    font-family: var(--font-teks);
+    font-size: 1.2rem;
+    line-height: 1.9;
+    font-weight: 50;
+}
+.footer-kontak-kami i {
+    font-size: 1.6rem;
+}
+footer svg {
+    margin-bottom: -20px;
+    margin-top: -7%;
+}
+/* END GAYANYA index.html */
 
+
+/* GAYANYA pengembalian-kucing.html */
+.wadah-utama-header-pengembalian {
+    background-color: var(--warna-utama2-coklat);
+    display: flex;
+}
+.gambar-pendukung-1 {
+    width: 24%;
+    margin-top: 2%;
+    margin-left: 8%;
+}
+.teks-judul-pengembalian {
+    display: inline-block;
+    margin-top: 3%;
+    margin-left: -5%;
+}
+.judul {
+    font-family: var(--font-judul);
+    font-weight: bold;
+    font-size: 2.5rem;
+    color: var(--warna-font-judul);
+}
+.teks-pembuka {
+    font-family: var(--font-teks);
+    padding-top: 2%;
+    width: 60%;
+    line-height: 1.7;
+    font-size: 1.3rem;
+    color: var(--warna-coksu-light);
+}
+.btn-kembali {
+    background-color: rgb(75, 49, 15);
+    font-family: var(--font-judul);
+    border-radius: 60px;
+    padding: 1.1rem;
+    margin-top: 2%;
+    font-size: 1.1rem;
+    margin-bottom: 3%;
+    margin-left: 6.6%;
+    border: none;
+    transition: all 0.3s;
+}
+.btn-kembali a::after {
+    content: " ➜";
+    margin-left: 5px;
+    font-weight: 800;
+    font-size: 1.4rem;
+    display: inline-block;
+    transition: all 0.2s;
+}
+.btn-kembali:hover {
+    scale: 1.05;
+    font-size: 1.2rem;
+    background-color: rgb(134, 93, 35);
+}
+.wadah-utama-langkah-pengembalian {
+    margin-top: 10%;
+}
+.sub-judul-pengembalian {
+    color: var(--warna-font-judul);
+    font-size: 1.8rem;
+    text-align: start;
+    font-family: var(--font-judul);
+    padding-left: 4%;
+}
+.wadah-4-kartu-langkah {
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    text-align: center;
+}
+.kartu-4-langkah {
+    background-color: rgb(75, 49, 15);
+    width: 10%;
+    margin-top: 4%;
+    padding: 2%;
+    border-radius: 30px;
+}
+.kartu-4-langkah i {
+    font-size: 3.1rem;
+    margin-bottom: 10%;
+}
+.kartu-4-langkah .judul-langkah {
+    font-size: 1.5rem;
+    font-family: var(--font-teks);
+}
+.kartu-4-langkah .penjelasan {
+    font-family: var(--font-judul);
+    font-size: 1.1rem;
+    padding-top: 5%;
+    line-height: 1.6;
+}
+/* END GAYANYA pengembalian-kucing.html */
 
 /* RESPONSIVE */
  /* Mobile */
   /* header */
-@media (min-width: 360px) and (max-width: 700px;) {
+@media (min-width: 360px) and (max-width: 700px) {
     header {
         border-radius: 0 0 4rem 4rem;
         padding-top: 0;
@@ -914,7 +1090,44 @@ footer img  {
     padding-right: 5%;
     line-height: 1.7;
     }
+
+    /* lokasi */
+    .wadah-utama-foto-lokasi {
+        display: none;
+    }
+    .bg-maps {
+        margin-left: 6%;
+        margin-right: 6%;
+    }
+
+    /* footer */
+    footer {
+        margin-top: 60%;
+    }
+    .footer-img-deskrip {
+        margin-top: 15%;
+    }
+    footer img  {
+    width: 63%;
+    padding-bottom: 5%;
+    }
+    .footer-img-deskrip p {
+        display: none;
+    }
+    .wadah-utama-footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 0;
+    }
+    .footer-jelajahi, .footer-kontak-kami, .footer-bantuan {
+        margin-top: 20%;
+        margin-right: 5%;
+        margin-left: 5%;
+    }
+    .footer-bantuan {
+        margin-bottom: 25%;
+    }
 }
 
  /* Ipad */
- @media (min-width: 760px)
+ @media (min-width: 760px) {}
