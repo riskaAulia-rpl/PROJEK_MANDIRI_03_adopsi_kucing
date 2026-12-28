@@ -16,7 +16,7 @@ body {
     background-color: var(--warna-utama1-cerah);
 }
 header {
-    background-image: url('/adopsi_kucing/asset/img/banner_web.png');
+    background-image: url('/asset/img/banner_web.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
@@ -772,14 +772,20 @@ footer svg {
     background-color: rgb(134, 93, 35);
 }
 .wadah-utama-langkah-pengembalian {
-    margin-top: 10%;
+    margin-top: 12%;
+    margin-bottom: 5%;
 }
 .sub-judul-pengembalian {
     color: var(--warna-font-judul);
     font-size: 1.8rem;
     text-align: start;
     font-family: var(--font-judul);
-    padding-left: 4%;
+    margin-left: 4%;
+    margin-bottom: 5%;
+    justify-content: center;
+    padding: calc(1% - 3px);
+    display: flex;
+    width: 25%;
 }
 .wadah-4-kartu-langkah {
     display: flex;
@@ -787,12 +793,29 @@ footer svg {
     color: white;
     text-align: center;
 }
+.kartu-4-langkah:hover {
+    scale: 1.1;
+}
 .kartu-4-langkah {
     background-color: rgb(75, 49, 15);
     width: 10%;
-    margin-top: 4%;
-    padding: 2%;
+    padding: 1.5%;
     border-radius: 30px;
+    position: relative;
+    transition: all 0.4s;
+}
+.urutan-step {
+    position: absolute;
+    background-color: rgb(211, 255, 145);
+    color: rgb(30, 75, 15);
+    font-size: 1.8rem;
+    font-weight: bolder;
+    top: -9%;
+    right: 73%;
+    box-shadow: 0px 4px 7px black;
+    padding: 4%;
+    border-radius: 50px;
+    font-family: var(--font-teks);
 }
 .kartu-4-langkah i {
     font-size: 3.1rem;
@@ -808,7 +831,56 @@ footer svg {
     padding-top: 5%;
     line-height: 1.6;
 }
+.wadah-utama-masih-punya-pertanyaan {
+    background-color: var(--warna-utama2-coklat);
+    margin-bottom: -3%;
+    display: flex;
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2%;
+    border-radius: 2rem;
+    box-shadow: 0px 8px 3px rgba(177, 139, 96, 0.822);
+}
+.paw {
+    font-size: 4rem;
+    color: rgb(65, 41, 12);
+    margin-left: 4%;
+}
+.wadah-utama-masih-punya-pertanyaan p {
+    font-family: var(--font-judul);
+    font-weight: bolder;
+    margin-left: 2%;
+    font-size: 1.8rem;
+    color: var(--warna-font-judul);
+    white-space: nowrap;
+}
+.wadah-utama-masih-punya-pertanyaan p span {
+    font-size: 1.1rem;
+    font-family: var(--font-teks);
+    font-weight: 500;
+}
+.wadah-utama-masih-punya-pertanyaan button {
+   background-color: hsla(83, 57%, 25%, 0.827);
+   border: 0;
+   border-radius: 6rem;
+   width: 15rem;
+   margin-left: 6%;
+   transition: all 0.3s;
+}
+.wadah-utama-masih-punya-pertanyaan button:hover {
+    background-color: hsla(83, 44%, 39%, 0.827);
+    scale: 1.1;
+    box-shadow: 0px 8px 5px hsla(83, 70%, 17%, 0.827);
+}
+.wadah-utama-masih-punya-pertanyaan button a {
+    text-decoration: none;
+    font-family: var(--font-judul);
+    color: white;
+    font-size: 1.3rem;
+}
 /* END GAYANYA pengembalian-kucing.html */
+
 
 /* RESPONSIVE */
  /* Mobile */
