@@ -16,7 +16,7 @@ body {
     background-color: var(--warna-utama1-cerah);
 }
 header {
-    background-image: url('/asset/img/banner_web.png');
+    background-image: url('asset/img/banner_web.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
