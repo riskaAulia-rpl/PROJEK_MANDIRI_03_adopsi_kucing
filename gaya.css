@@ -738,6 +738,9 @@ footer svg {
     font-size: 2.5rem;
     color: var(--warna-font-judul);
 }
+.judul i {
+    margin-right: calc(1rem - 7px);
+}
 .teks-pembuka {
     font-family: var(--font-teks);
     padding-top: 2%;
@@ -880,6 +883,23 @@ footer svg {
     font-size: 1.3rem;
 }
 /* END GAYANYA pengembalian-kucing.html */
+
+/* GAYANYA cara-adopsi.html */
+.cara-adopsi {
+    margin-left: 5%;
+}
+.img-hiasan-cara-adopsi1 {
+    width: 40%;
+    margin-top: 6%;
+    margin-right: 2.8rem;
+    margin-bottom: 1rem;
+}
+.img-hiasan-cara-adopsi2 {
+    width: 25%;
+    margin-top: 9%;
+    margin-left: 8%;
+}
+/* END GAYANYA cara-adopsi.html */
 
 
 /* RESPONSIVE */
@@ -1202,4 +1222,4 @@ footer svg {
 }
 
  /* Ipad */
- @media (min-width: 760px) {}
+ /* @media (min-width: 760px) {} */
