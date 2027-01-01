@@ -778,7 +778,7 @@ footer svg {
     margin-top: 12%;
     margin-bottom: 5%;
 }
-.sub-judul-pengembalian {
+.sub-judul-pengembalian, .subjudul-langkah {
     color: var(--warna-font-judul);
     font-size: 1.8rem;
     text-align: start;
@@ -789,6 +789,7 @@ footer svg {
     padding: calc(1% - 3px);
     display: flex;
     width: 25%;
+    white-space: nowrap;
 }
 .wadah-4-kartu-langkah {
     display: flex;
@@ -833,6 +834,7 @@ footer svg {
     font-size: 1.1rem;
     padding-top: 5%;
     line-height: 1.6;
+    color: rgba(255, 255, 255, 0.853);
 }
 .wadah-utama-masih-punya-pertanyaan {
     background-color: var(--warna-utama2-coklat);
@@ -894,10 +896,48 @@ footer svg {
     margin-right: 2.8rem;
     margin-bottom: 1rem;
 }
+.section-langkah-cara-adopsi {
+    display: flex;
+    margin-top: 10%;
+    margin-bottom: 12.3%;
+}
 .img-hiasan-cara-adopsi2 {
-    width: 25%;
-    margin-top: 9%;
+    width: 26%;
+    height: 10%;
     margin-left: 8%;
+    margin-top: 7%;
+}
+.subjudul-langkah {
+    margin-bottom: 5%;
+    margin-left: -5%;
+}
+.wadah-utama-langkah-adopsi {
+    margin-left: 12%;
+}
+.wadah-utama-langkah-langkah-adopsi {
+    margin-left: -7.1rem;
+}
+.wadah-perlangkah {
+    background-color: rgb(75, 49, 15);
+    border-radius: calc(1rem - 2px);
+    padding: 1.5rem;
+    width: 50vw;
+    margin-bottom: 4%;
+    color: white;
+}
+.wadah-perlangkah h3 {
+    font-size: 1.5rem;
+    font-family: var(--font-judul);
+    padding-bottom: 2%;
+}
+.wadah-perlangkah p {
+    font-size: 1.2rem;
+    font-family: var(--font-teks);
+    color: rgba(255, 255, 255, 0.853);
+}
+.ikon-cara-adopsi {
+    font-size: 1.8rem;
+    padding-right: 2%;
 }
 /* END GAYANYA cara-adopsi.html */
 
